@@ -14,7 +14,7 @@ Every morning she writes first: how are you, what's on today, do we go or adjust
 
 > Calendar estimates and self-observation, not medical advice. Do not use for contraception.
 
-**По-русски, коротко.** Burning Girl это скил, который каждое утро пишет тебе сам: как ты, что у нас сегодня, идём или подстроим. Спрашивает по трём векторам: база, реализация, удовольствие. Вопросы можно поменять на свои. Ответы лежат заметками у тебя на компьютере. Из них через несколько недель видно, что на самом деле влияет на твоё самочувствие и на то, как ты делаешь дела. По желанию считает день цикла и показывает, как он связан с твоим состоянием. Работает в Claude, ChatGPT, Cursor, Codex. Говорит на твоём языке. Как поставить: [SETUP.md](SETUP.md).
+**По-русски, коротко.** Burning Girl это скил, который каждое утро пишет тебе сам: как ты, что у нас сегодня, идём или подстроим. Спрашивает по трём векторам: база, реализация, удовольствие. Вопросы можно поменять на свои. Ответы лежат заметками у тебя на компьютере. Из них через несколько недель видно, что на самом деле влияет на твоё самочувствие и на то, как ты делаешь дела. Подключается к твоему планированию: показывает дела на сегодня из плана недели и отмечает сделанное. По желанию считает день цикла и показывает, как он связан с твоим состоянием. Работает в Claude, ChatGPT, Cursor, Codex. Говорит на твоём языке. Как поставить: [SETUP.md](SETUP.md). Если полезно, поставь звёздочку ⭐ этому репозиторию: github.com/michiamoalena/burning-girl
 
 ---
 
@@ -38,7 +38,7 @@ One message, in blocks, never a form.
 
 - **A hello** that remembers yesterday. *"How's the neck?"*
 - **A few questions across three vectors.** By default: **base** (sleep, body, mood), **realization** (what you're building) and **pleasure** (what's just for you).
-- **Today's plan**, if you keep one. Otherwise one question: what's the one thing today?
+- **Today's plan, from your own planning.** If you keep week plans, 12-week planning or a backlog, she plugs into it: reads today's tasks from your plan, marks what you say you did, drops new ideas into your backlog. No planning? Then one question: what's the one thing today?
 - **"Go, or do we adjust?"** Slept five hours and everything hurts? Then the plan shrinks to one small step, or to nothing.
 
 You answer in one message, by voice, out of order. She sorts it and writes the day down in your words.
@@ -87,7 +87,7 @@ next period = last period start + your cycle length
 ovulation   = next period − 14 days
 ```
 
-Most apps put ovulation on "day 14, counting forward". That is only right for a 28-day cycle. The luteal phase is the stable one, about 14 days for nearly everyone; the follicular phase is the part that stretches. On a 34-day cycle a "day 14" model is **a week out**, and every window after it inherits the error.
+Most apps put ovulation on "day 14, counting forward". That is only right for a 28-day cycle. The luteal phase is the stable one, about 14 days for nearly everyone; the follicular phase is the part that stretches. On a 34-day cycle ovulation falls around day 20; a "day 14" model is **six days out**, and every window after it inherits the error.
 
 ### What she will never tell you
 
@@ -129,7 +129,7 @@ Two minutes. Works in **Claude**, **ChatGPT**, **Cursor**, **Codex**, or anythin
 
 **Cursor, Codex, Claude Code.** Copy the contents of `skill/` into a folder called `burning-girl` inside your working folder. Say *"read burning-girl/SKILL.md and start"*.
 
-Then answer three things: what time, which questions, and whether you want the cycle. More detail and what to do when something breaks: [SETUP.md](SETUP.md).
+Then answer four things: what time, which questions, whether you want the cycle, and where your planning lives if you keep one. More detail and what to do when something breaks: [SETUP.md](SETUP.md).
 
 ---
 
@@ -144,5 +144,7 @@ No commands. Write the way you'd write to a person, in your own language.
 ## Where this is up to
 
 Early. Built by one person for herself, now being tried by a few others. The morning, the notes and the cycle maths are solid. The part that adapts the windows to your body and the hypothesis summaries are **hypotheses themselves**: not proven on anyone yet, including me.
+
+**If she's useful to you, star the repo** ⭐ [github.com/michiamoalena/burning-girl](https://github.com/michiamoalena/burning-girl). It's how other people find her.
 
 Issues and pull requests welcome, especially **"this broke while I was setting it up"** and **"this was wrong about me."** Those two are worth more than any feature request.

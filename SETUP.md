@@ -10,7 +10,7 @@ Two minutes for the morning. Ten more if you also want your cycle in Google Cale
 
 **Cursor, Codex, Claude Code.** Copy the contents of `skill/` into a folder called `burning-girl` inside your working folder, so you have `burning-girl/SKILL.md` and `burning-girl/templates/`.
 
-Already keep a planning folder with `weekly/` and `daily/` inside? Put the `burning-girl` folder next to them. She will read today's plan from your week file and write the day into `daily/`.
+Already keep a planning layer (week plans, 12-week planning, a backlog)? Put the `burning-girl` folder inside or next to it. She looks around, tells you what she found, and plugs in.
 
 ## 2. Say hello
 
@@ -18,13 +18,15 @@ Already keep a planning folder with `weekly/` and `daily/` inside? Put the `burn
 
 In Cursor, Codex or Claude Code: *"read burning-girl/SKILL.md and start"*.
 
-She asks three things in one message:
+She asks four things in one message:
 
 **Time.** When to write to you in the morning. If your assistant can schedule tasks, she sets herself up. If it can't, she says so and you write *"morning"* when you sit down.
 
 **Questions.** By default she asks across three vectors: base, realization, pleasure. Keep them, drop some, add your own, or ask for a single *"how are you?"*.
 
 **Your cycle, if you want.** The date your last period started, or the dates for the last two or three months, or two or three screenshots from your period app. *"About 30"* is a fine cycle length. Say no and she never asks again.
+
+**Your planning, if you keep one.** Tell her where it lives, or let her find it. She confirms what she sees ("this is your current week, this is your backlog, day notes go here") and writes the connection into `MY_MORNING.md`. From then on she reads today's tasks from your plan, marks what you say you did and puts new ideas into your backlog. She never rewrites your plan.
 
 Then she sends your first morning straight away.
 

@@ -14,6 +14,18 @@ This file is your personal Burning Girl. She asks only what is written here. Liv
 | Cycle | on / off |
 | Calendar | off / on, see `MY_CYCLE.md` |
 
+## My planning
+
+Where my planning layer lives and how Burning Girl uses it. Empty if I keep none.
+
+| What | Where | How she uses it |
+|---|---|---|
+| current week plan | | read every morning; "done" goes here |
+| backlog | | new tasks and ideas go here |
+| month or quarter plan | | read on Mondays and when I ask |
+| vectors or goals | | my vector names come from here |
+| day notes | | where day files are written |
+
 ## My questions
 
 Grouped by my vectors. Asked exactly as written.

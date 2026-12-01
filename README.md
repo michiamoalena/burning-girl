@@ -103,7 +103,7 @@ After about three cycles she starts offering to move the window boundaries to ma
 
 The original idea: your cycle in Google Calendar as six windows, in a calendar of their own, marked as *free*. When you pick a date for a trip, a negotiation or a party, you can see what you're choosing.
 
-She offers it once. If you say yes she creates the calendar, writes the current cycle and one predicted one, and recalculates when your period comes early or late. With the calendar connected she also reads your day and speaks up: *"You've got five calls today and yesterday you said you were wiped out. Want to move a couple?"* She suggests. She never moves anything herself.
+She offers it once, when you first meet. If you say yes she creates the calendar, writes the current cycle and one predicted one, and recalculates when your period comes early or late. With the calendar connected she also reads your day and speaks up: *"You've got five calls today and yesterday you said you were wiped out. Want to move a couple?"* She suggests. She never moves anything herself.
 
 ---
 

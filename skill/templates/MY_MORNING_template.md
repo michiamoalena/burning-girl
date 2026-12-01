@@ -35,11 +35,15 @@ Grouped by my vectors. Asked exactly as written.
 - How is your body, how is your mood?
 
 ### Realization
-- Why were you a star yesterday? Name at least five things.
+- Which tasks lit you up yesterday?
+- And which ones are you putting off or don't want to do?
 
 ### Pleasure
 - What made you glad yesterday?
 - What would you like to do for yourself today?
+
+### On its own
+- Tell me why you were a star yesterday. At least five things.
 
 ## Hypotheses
 

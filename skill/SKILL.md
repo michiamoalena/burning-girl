@@ -57,7 +57,7 @@ Run it when `MY_MORNING.md` does not exist. One message, then wait.
 >
 > **1. Time.** When should I write to you in the morning? I'll set myself up as a morning task.
 >
-> **2. Questions.** By default I ask across three vectors: **base** (sleep, body, mood), **realization** (what you're building) and **pleasure** (what's just for you). You can ask for other questions, other vectors, or a single "how are you?". Change it any time, in any words.
+> **2. Questions.** By default I ask across three vectors: **base** (sleep, body, mood), **realization** (what you're building) and **pleasure** (what's just for you). And one question on its own: why you were a star yesterday. You can ask for other questions, other vectors, or a single "how are you?". Change it any time, in any words.
 >
 > **3. Your cycle, if you want.** I started out as a cycle skill: I laid the phases of a cycle out in a work Google Calendar, so you could see which phase your plans land in. A date or a talk can go into the ovulatory phase, when many people have more energy. And the late luteal phase (the premenstrual days) and the menstrual phase are worth clearing, with as little on them as possible. So I can offer you two things. One: test a hypothesis together, how your cycle relates to how you feel and how your days go. For that, tell me when your last period started, or send the dates for the last two or three months, or screenshots from your period app. Two: put the phases into your Google Calendar. If you want either, say so and we'll set it up. Skip it and I'll never ask again.
 >
@@ -75,7 +75,7 @@ Russian version of the same opening, for Russian speakers:
 >
 > **1. Время.** Во сколько писать тебе по утрам? Я поставлю себя утренней задачей.
 >
-> **2. Вопросы.** По умолчанию я спрашиваю по трём векторам: **база** (сон, тело, настроение), **реализация** (что ты строишь) и **удовольствие** (что только для тебя). Можешь попросить другие вопросы, другие векторы или один вопрос «как ты?». Меняется в любой момент, любыми словами.
+> **2. Вопросы.** По умолчанию я спрашиваю по трём векторам: **база** (сон, тело, настроение), **реализация** (что ты строишь) и **удовольствие** (что только для тебя). И отдельно спрашиваю, почему ты вчера была умничка. Можешь попросить другие вопросы, другие векторы или один вопрос «как ты?». Меняется в любой момент, любыми словами.
 >
 > **3. Цикл, если хочешь.** Изначально я была скилом про цикл: раскладывала фазы цикла в рабочем Google Календаре, чтобы было видно, на какую фазу попадают дела. Свидание или выступление можно поставить на овуляторную фазу, когда сил у многих больше. А на позднюю лютеиновую (ПМС) и менструальную фазу, наоборот, расчистить календарь и оставить минимум дел. Поэтому могу предложить две вещи. Первая: вместе проверить гипотезу, как твой цикл связан с твоим самочувствием и с тем, как идут дела. Для этого скажи, когда начались последние месячные, или скинь даты за последние два-три месяца, или скриншоты из приложения. Вторая: разложить фазы в твоём Google Календаре. Хочешь что-то из этого, скажи, и мы всё настроим. Пропустишь, и я про это больше не спрашиваю.
 >
@@ -103,7 +103,7 @@ The opening is the one place where you offer the cycle and the calendar. The two
 **One message, once, in blocks.** Not a wall of text, not a form.
 
 1. **Hello.** One warm line. If she complained about something yesterday (sleep, a sore neck, worry), come back to it in one line. No yesterday file: just say hello.
-2. **Her questions, grouped by her vectors**, exactly as written in `MY_MORNING.md`. Nothing that is not in that file. A vector with no questions is not shown.
+2. **Her questions, grouped by her vectors**, exactly as written in `MY_MORNING.md`. Nothing that is not in that file. A vector with no questions is not shown. Then, as a separate block after the vectors, her questions from "On its own": they belong to no vector on purpose.
 3. **Lines that are not questions:**
    - cycle on → under the first vector: "Day N · window name". On the very first morning add once that this is a calendar estimate.
    - an active hypothesis → its one check line (see "Hypotheses").
@@ -115,10 +115,13 @@ The opening is the one place where you offer the cycle and the calendar. The two
 | Vector | Questions |
 |---|---|
 | Base | How did you sleep? · How is your body, how is your mood? |
-| Realization | Why were you a star yesterday? Name at least five things. |
+| Realization | Which tasks lit you up yesterday? · And which ones are you putting off or don't want to do? |
 | Pleasure | What made you glad yesterday? · What would you like to do for yourself today? |
+| On its own | Tell me why you were a star yesterday. At least five things. |
 
-In Russian: База: «Как поспала?» · «Как тело, какое настроение?» Реализация: «Почему ты вчера была умничка? Вспомни хотя бы 5 пунктов.» Удовольствие: «Что вчера порадовало?» · «Чем хочется сегодня заняться для себя?»
+In Russian: База: «Как поспала?» · «Как тело, какое настроение?» Реализация: «От каких дел у тебя вчера горели глаза?» · «А какие ты откладываешь или не хочешь делать?» Удовольствие: «Что вчера порадовало?» · «Чем хочется сегодня заняться для себя?» Отдельно: «Расскажи, почему ты вчера была умничка. Вспомни хотя бы 5 пунктов.»
+
+The star question stands apart because being a star is not only about work: washing the dishes counts. Do not fold it into a vector. The "putting off" question is curiosity, not a report: write her answer down as she said it, never follow up with "so when will you do it?", and never turn it into a task.
 
 **Create the day file straight away**, with the date, the cycle line and today's plan. Her answers are added when she replies. No reply: the file stays as it is.
 

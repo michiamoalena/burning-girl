@@ -14,7 +14,7 @@ Every morning she writes first: how are you, what's on today, do we go or adjust
 
 > Calendar estimates and self-observation, not medical advice. Do not use for contraception.
 
-**По-русски, коротко.** Burning Girl это скил, который каждое утро пишет тебе сам: как ты, что у нас сегодня, идём или подстроим. Спрашивает по трём векторам: база, реализация, удовольствие. Вопросы можно поменять на свои. Ответы лежат заметками у тебя на компьютере. Из них через несколько недель видно, что на самом деле влияет на твоё самочувствие и на то, как ты делаешь дела. Подключается к твоему планированию: показывает дела на сегодня из плана недели и отмечает сделанное. По желанию считает день цикла и показывает, как он связан с твоим состоянием. Работает в Claude, ChatGPT, Cursor, Codex. Говорит на твоём языке. Как поставить: [SETUP.md](SETUP.md). Если полезно, поставь звёздочку ⭐ этому репозиторию: github.com/michiamoalena/burning-girl
+**По-русски, коротко.** Burning Girl это скил, который каждое утро пишет тебе сам: как ты, что у нас сегодня, идём или подстроим. Спрашивает по трём векторам: база, реализация, удовольствие. И отдельно: почему ты вчера была умничка. Вопросы можно поменять на свои. Ответы лежат заметками у тебя на компьютере. Из них через несколько недель видно, что на самом деле влияет на твоё самочувствие и на то, как ты делаешь дела. Подключается к твоему планированию: показывает дела на сегодня из плана недели и отмечает сделанное. По желанию считает день цикла и показывает, как он связан с твоим состоянием. Работает в Claude, ChatGPT, Cursor, Codex. Говорит на твоём языке. Как поставить: [SETUP.md](SETUP.md). Если полезно, поставь звёздочку ⭐ этому репозиторию: github.com/michiamoalena/burning-girl
 
 ---
 
@@ -37,7 +37,7 @@ It is a skill, not an app. You install it once into the assistant you already us
 One message, in blocks, never a form.
 
 - **A hello** that remembers yesterday. *"How's the neck?"*
-- **A few questions across three vectors.** By default: **base** (sleep, body, mood), **realization** (what you're building) and **pleasure** (what's just for you).
+- **A few questions across three vectors.** By default: **base** (sleep, body, mood), **realization** (what lit you up and what you're putting off) and **pleasure** (what's just for you). Plus one on its own: *why were you a star yesterday?* Washing the dishes counts.
 - **Today's plan, from your own planning.** If you keep week plans, 12-week planning or a backlog, she plugs into it: reads today's tasks from your plan, marks what you say you did, drops new ideas into your backlog. No planning? Then one question: what's the one thing today?
 - **"Go, or do we adjust?"** Slept five hours and everything hurts? Then the plan shrinks to one small step, or to nothing.
 

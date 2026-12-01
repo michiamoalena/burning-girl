@@ -35,7 +35,7 @@ Grouped by my vectors. Asked exactly as written.
 - How is your body, how is your mood?
 
 ### Realization
-- Five things from yesterday you get credit for?
+- Why were you a star yesterday? Name at least five things.
 
 ### Pleasure
 - What made you glad yesterday?

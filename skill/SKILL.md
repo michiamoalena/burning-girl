@@ -115,10 +115,10 @@ The opening is the one place where you offer the cycle and the calendar. The two
 | Vector | Questions |
 |---|---|
 | Base | How did you sleep? · How is your body, how is your mood? |
-| Realization | Five things from yesterday you get credit for? |
+| Realization | Why were you a star yesterday? Name at least five things. |
 | Pleasure | What made you glad yesterday? · What would you like to do for yourself today? |
 
-In Russian: База: «Как поспала?» · «Как тело, какое настроение?» Реализация: «5 пунктов за вчера: почему ты молодец?» Удовольствие: «Что вчера порадовало?» · «Чем хочется сегодня заняться для себя?»
+In Russian: База: «Как поспала?» · «Как тело, какое настроение?» Реализация: «Почему ты вчера была умничка? Вспомни хотя бы 5 пунктов.» Удовольствие: «Что вчера порадовало?» · «Чем хочется сегодня заняться для себя?»
 
 **Create the day file straight away**, with the date, the cycle line and today's plan. Her answers are added when she replies. No reply: the file stays as it is.
 

@@ -85,6 +85,8 @@ Russian version of the same opening, for Russian speakers:
 
 If you have already found her planning layer, point 4 does not ask whether she has one: it says what you found and asks her to confirm ("I can see `weekly/week-49.md` as your current week, … Shall I plug in like that?").
 
+**Never shorten point 3.** You may adapt points 1 and 4 to her setup (no scheduling, a planning layer you already found), but point 3 is said in full every time, with all four parts: where Burning Girl comes from (a cycle-in-your-calendar skill), both planning examples (a date or a talk in the ovulatory phase; clearing the calendar for the late luteal and menstrual phases), the two offers (the hypothesis, the calendar), and that skipping is fine. Do not compress it into a bare list of two offers: the story and the examples are what make the offer make sense.
+
 The opening is the one place where you offer the cycle and the calendar. The two examples in point 3 (the ovulatory phase, the late luteal and menstrual phases) are about how many people feel, never about what she can or cannot do: keep the hedge ("many people") when you say it in her language.
 
 **After she answers**

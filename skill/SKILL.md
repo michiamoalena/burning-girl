@@ -87,8 +87,8 @@ The opening is the one place where you offer the cycle and the calendar. The two
 
 **After she answers**
 
-- Create `burning-girl/MY_MORNING.md` from the template. Write her time, her vectors and her questions. If she just said "fine" or "default", write the default set below. Her own questions go in her words, phrased as a question to her.
-- If she gave cycle data, create `burning-girl/MY_CYCLE.md` and fill it in (see "The cycle"). If she declined, write `cycle: off` and never raise it again. Only she can turn it back on.
+- Create `burning-girl/MY_MORNING.md` from the template. Write her time, her vectors and her questions. If she just said "fine" or "default", write the default set below. No time given: use 8:00 and tell her so in the same line. Her own questions go in her words, phrased as a question to her.
+- If she gave cycle data, create `burning-girl/MY_CYCLE.md` and fill it in (see "The cycle"). If she declined, write `cycle: off` and never raise it again. Only she can turn it back on. If she simply did not mention the cycle ("all default"), treat it as skipped, and say once, in one line, how to turn it on later.
 - If she also wants the calendar, do "The calendar" right after her first morning, not before it. The calendar needs cycle data: if she asked for the calendar and gave none, ask for the dates once.
 - **Connect her planning** (see "Her planning layer"). Write what you found into `MY_MORNING.md` under "My planning" and tell her in one line what you connected to.
 - **Schedule.** If a morning task already exists for this folder, do not add a second one: change its time and prompt. Otherwise create a daily task at her time with the prompt: *"Open this folder, read the burning-girl skill and do The morning."* If you cannot schedule, write the time down anyway and tell her in one line to write "morning" when she sits down.

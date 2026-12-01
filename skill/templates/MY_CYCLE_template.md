@@ -13,7 +13,7 @@ Everything Burning Girl knows about you. Lives on your machine. Edit it freely.
 | Ovulation day | day `__` (= cycle length − 14) |
 | Calendar | `Burning Girl` · id `__` |
 | Window names | medical / tide / weather / plain / custom |
-| Morning check-in | on at `__:__` / off |
+| Morning settings | see `MY_MORNING.md` |
 | Language | `__` |
 
 ## Cycle history
@@ -36,11 +36,17 @@ Newest first. Length is measured from day 1 to day 1 of the next.
 | Next period expected | `__` — *estimate* |
 | Ovulation expected | `__` — *estimate / confirmed* |
 
-## Daily log
+## Daily notes
 
-| Date | Day | Window | What she said |
-|---|---|---|---|
-| | | | |
+One file per day in `days/` (or in `daily/` if you keep a planning folder). Each carries its cycle day and window.
+
+## Cycle recaps
+
+At each new day 1: for each window of the cycle that just ended, two or three things she actually said.
+
+| Cycle started | Window | What she said |
+|---|---|---|
+| | | |
 
 ## Patterns — from cycle three onward
 

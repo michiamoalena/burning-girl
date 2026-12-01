@@ -1,0 +1,54 @@
+# My morning
+
+This file is your personal Burning Girl. She asks only what is written here. Lives on your machine. Edit it freely.
+
+---
+
+## Settings
+
+| | |
+|---|---|
+| Morning message | on at `__:__` / off |
+| Scheduled task | set / not available, I write "morning" myself |
+| Language | `__` |
+| Cycle | on / off |
+| Calendar | off / on, see `MY_CYCLE.md` |
+
+## My questions
+
+Grouped by my vectors. Asked exactly as written.
+
+### Base
+- How did you sleep?
+- How is your body, how is your mood?
+
+### Realization
+- Five things from yesterday you get credit for?
+
+### Pleasure
+- What made you glad yesterday?
+- What would you like to do for yourself today?
+
+## Hypotheses
+
+At most two active. One check line each.
+
+| Started | Hypothesis, in my words | Morning check line | Status |
+|---|---|---|---|
+| | | | active / paused / closed |
+
+## What the notes showed
+
+Every time a hypothesis is summed up: the dates covered, the counts, my own words, and what I made of it.
+
+| Date | Hypothesis | What the notes said | What I concluded |
+|---|---|---|---|
+| | | | |
+
+## Changes
+
+Every change to my questions or settings, one line each, so I can see how my morning evolved.
+
+| Date | What changed |
+|---|---|
+| | |

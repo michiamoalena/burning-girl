@@ -1,54 +1,64 @@
 # Setup
 
-Ten minutes, most of it answering questions about yourself.
+Two minutes for the morning. Ten more if you also want your cycle in Google Calendar.
 
-## Before you start
+## 1. Put her where your assistant lives
 
-- **Claude**, with the **Google Calendar** connector turned on
-- **Browser access**, once — Google's calendar API can create events but not calendars, so the only way to make you a separate one is through the browser. After setup you'll never need this again.
+**Claude (desktop app).** Download `burning-girl.skill` from this repository and use **Save skill** on the file. Open the project or folder you want her to live in.
 
-## 1. Install the skill
+**ChatGPT.** Create a project called *Burning Girl*. Paste the full text of `skill/SKILL.md` into the project instructions.
 
-Download `burning-girl.skill` from this repository and save it. In Claude, use **Save skill** on the file.
+**Cursor, Codex, Claude Code.** Copy the contents of `skill/` into a folder called `burning-girl` inside your working folder, so you have `burning-girl/SKILL.md` and `burning-girl/templates/`.
 
-Prefer to do it by hand? Copy the contents of `skill/` into your skills directory.
+Already keep a planning folder with `weekly/` and `daily/` inside? Put the `burning-girl` folder next to them. She will read today's plan from your week file and write the day into `daily/`.
 
-## 2. Make a home for it
+## 2. Say hello
 
-Create a project and call it **Burning Girl**. Add the skill to it.
+> Burning Girl
 
-This isn't strictly required, but it's worth it: your cycle data stays in one place instead of scattered through work chats, and the morning check-in has somewhere to live.
+In Cursor, Codex or Claude Code: *"read burning-girl/SKILL.md and start"*.
 
-## 3. Say hello
+She asks three things in one message:
 
-> set up my cycle calendar
+**Time.** When to write to you in the morning. If your assistant can schedule tasks, she sets herself up. If it can't, she says so and you write *"morning"* when you sit down.
 
-Then answer as they come:
+**Questions.** By default she asks across three vectors: base, realization, pleasure. Keep them, drop some, add your own, or ask for a single *"how are you?"*.
 
-**Your cycle.** Send two or three screenshots from whatever period app you use — it'll read the dates out of them. No app? Just say when your last period started, how long it usually lasts, and roughly how long your cycle runs. "About 30" is a fine answer.
+**Your cycle, if you want.** The date your last period started, or the dates for the last two or three months, or two or three screenshots from your period app. *"About 30"* is a fine cycle length. Say no and she never asks again.
 
-**Browser access.** It'll ask, create a calendar called *Burning Girl*, and come back. If that fails it'll ask you to make one yourself, and if that fails too it'll write into your main calendar and tell you it did.
+Then she sends your first morning straight away.
 
-**Morning check-in.** It'll ask whether you want a message each morning and at what time. Say no if you want — you'll just need to tell it yourself when your period starts.
+## 3. What appears in your folder
 
-**Window names.** Medical by default. If you'd rather they weren't readable over your shoulder, ask for the neutral ones.
+```
+burning-girl/
+  MY_MORNING.md        your time, your questions, your hypotheses
+  MY_CYCLE.md          your cycle, only if you turned it on
+  days/2026-12-02.md   one file per day, in your words
+```
 
-## 4. Look at your calendar
+These files are everything she knows. Open them, edit them, delete them.
 
-Six windows across this cycle and the next, marked as *free* so nobody sees you as busy.
+## 4. Optional: your cycle in Google Calendar
 
-Try it straight away — pick something you need to schedule in the next month or two, and see which window it lands in. That's the whole product.
+Say *"put my cycle in my calendar"*. You need the **Google Calendar** connector turned on, and once, **browser access**: Google's calendar API can create events but not calendars, so the browser is the reliable way to make you a separate one.
+
+She creates a calendar called *Burning Girl*, writes six windows for this cycle and the next, marked as *free* so nobody sees you as busy. Names are medical by default. If you'd rather they weren't readable over your shoulder, ask for the neutral ones.
 
 ---
 
 ## When things go wrong
 
-**Screenshots didn't read properly.** Just tell it the dates instead.
+**No morning messages arriving.** Scheduled tasks aren't available everywhere, and in some apps they only run while the app is open. Ask her to check. If she can't schedule, write *"morning"* yourself.
 
-**Couldn't create the calendar.** It'll fall back to your main calendar. To fix it later: create a calendar in Google Calendar settings, then say *"move my cycle windows into the Burning Girl calendar."*
+**Two morning messages.** Something else already scheduled a morning task for the same folder. Tell her *"there are two morning tasks, keep one"*.
 
-**No morning messages arriving.** Scheduled tasks aren't available everywhere. Ask it to check — if it can't, you're in manual mode, and *"it started"* is the phrase that matters.
+**She asks too much.** *"Just ask how I am."* She rewrites `MY_MORNING.md` and tells you what changed.
 
-**Dates look wrong.** Say *"my cycle is actually about N days"* and it'll redo everything. If your cycles vary a lot, say so — it'll stop predicting so far ahead.
+**Screenshots didn't read properly.** Tell her the dates instead.
 
-**Want it gone.** Delete the *Burning Girl* calendar in Google Calendar, delete `MY_CYCLE.md`, remove the skill. Nothing is left anywhere else.
+**Dates look wrong.** *"My cycle is actually about N days."* If your cycles vary a lot, say so and she stops naming windows ahead.
+
+**Couldn't create the calendar.** She falls back to your main calendar and says so. To fix it later: create a calendar in Google Calendar settings, then say *"move my cycle windows into the Burning Girl calendar."*
+
+**Want her gone.** Remove the morning task, delete the `burning-girl` folder, remove the skill. If you used the calendar, delete the *Burning Girl* calendar in Google Calendar. Nothing is left anywhere else.
